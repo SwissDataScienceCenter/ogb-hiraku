@@ -12,6 +12,8 @@ type = "Apache-2.0"
 [io.buildpacks]
 include = [
     "init.d/",
+    "Procfile",
+    "start-dashboard.sh",
     "project.toml",
     "pyproject.toml",
     "uv.lock",
