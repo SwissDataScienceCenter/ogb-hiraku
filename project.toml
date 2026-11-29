@@ -12,7 +12,6 @@ type = "Apache-2.0"
 [io.buildpacks]
 include = [
     "init.d/",
-    "hiraku.yml",
     "project.toml",
     "pyproject.toml",
     "uv.lock",
