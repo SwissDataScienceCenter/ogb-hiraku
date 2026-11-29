@@ -27,6 +27,9 @@ against that record, then compare validation ROC-AUC with the baseline.
 
 ## Use a coding agent
 
+To install coding agents when a Renku session starts, set
+`HIRAKU_INSTALL_AGENTS=1` in the launcher environment variables.
+
 From the repository directory, launch your preferred agent.
 
 | Agent | Command |

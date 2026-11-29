@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# Dashboard sessions only need the Python environment.
-if [[ "${HIRAKU_DASHBOARD_SESSION:-}" == "1" ]]; then
+# Coding agents are optional for sessions built from this repository.
+if [[ "${HIRAKU_INSTALL_AGENTS:-}" != "1" ]]; then
     return 0 2>/dev/null || exit 0
 fi
 
