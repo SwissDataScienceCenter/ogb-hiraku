@@ -1,5 +1,10 @@
 #!/bin/bash
 
+# Dashboard sessions only need the Python environment.
+if [[ "${HIRAKU_DASHBOARD_SESSION:-}" == "1" ]]; then
+    return 0 2>/dev/null || exit 0
+fi
+
 setup_node_tools() {
     local -a packages=()
     export NVM_DIR="${HOME}/.nvm"
